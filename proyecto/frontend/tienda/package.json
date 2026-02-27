@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@vee-validate/zod": "^4.12.8",
-    "axios": "^1.6.8",
+    "axios": "^1.13.5",
     "bootstrap": "^5.3.3",
     "vee-validate": "^4.12.8",
     "vue": "^3.4.21",
